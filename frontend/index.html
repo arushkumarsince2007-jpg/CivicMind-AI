@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CivicMind AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>CivicMind AI 🚀</h1>
+    <p class="tagline">Turn 20 minute complaints into 10 seconds.</p>
+
+    <div class="card">
+        <form id="uploadForm">
+            <input type="file" id="image" required />
+            <input type="text" id="location" placeholder="Enter location..." required />
+            <button type="submit">Analyze Issue</button>
+        </form>
+    </div>
+
+    <div class="loading" id="loading">Processing AI Agents...</div>
+
+    <!-- Draft Section -->
+    <div class="draft-card" id="draftSection">
+        <h2>AI Generated Complaint Draft</h2>
+        <textarea id="draftText"></textarea>
+
+        <div class="btn-group">
+            <button id="approveBtn" class="approve">Approve & Send</button>
+            <button id="editBtn" class="edit">Edit</button>
+        </div>
+    </div>
+
+    <!-- Final Result -->
+    <div class="result-card" id="resultSection">
+        <h3>Complaint Sent Successfully ✅</h3>
+        <p><strong>Complaint ID:</strong> <span id="complaintId"></span></p>
+        <p><strong>Authority:</strong> <span id="authority"></span></p>
+        <p><strong>Status:</strong> <span id="status"></span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
