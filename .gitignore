@@ -1,0 +1,19 @@
+# Secrets — never commit
+.env
+
+# YOLO auto-downloads this on first run — no need to commit 6.5MB binary
+yolov8n.pt
+
+# Local SQLite DB and uploaded photos — personal/generated data
+civicmind.db
+uploads/*
+!uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

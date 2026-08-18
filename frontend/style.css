@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.container {
+    width: 420px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.tagline {
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.approve {
+    background: #00ff9d;
+    color: black;
+}
+
+.edit {
+    background: #ffc107;
+    color: black;
+}
+
+.loading {
+    display: none;
+    margin-top: 15px;
+    color: yellow;
+}
+
+.draft-card {
+    display: none;
+    margin-top: 20px;
+    background: rgba(0, 255, 150, 0.08);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.result-card {
+    display: none;
+    margin-top: 20px;
+    background: rgba(0, 150, 255, 0.1);
+    padding: 15px;
+    border-radius: 15px;
+}

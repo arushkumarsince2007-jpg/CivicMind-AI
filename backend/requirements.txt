@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+pydantic
+python-dotenv
+ultralytics
+opencv-python-headless
+numpy
+requests
+openai
+
+# Not currently imported anywhere in the code — remove until actually
+# used (RAG-ready authority mapping is a roadmap item, not shipped):
+# faiss-cpu, langchain, chromadb, langgraph, jinja2, email-validator,
+# psycopg2-binary, aiofiles
